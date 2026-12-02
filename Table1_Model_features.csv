@@ -1,0 +1,6 @@
+﻿Model,Multiscale modeling,Frequency information,Cross-variable feature aggregation,Band-specific variable selection
+MSPatch,Yes,No,No,No
+iTransformer,No,No,Yes,No
+MSGNet,Yes,Yes,Yes,No
+FreEformer,No,Yes,Yes,No
+BandRefNet,Yes,Yes,Yes,Yes

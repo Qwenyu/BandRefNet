@@ -1,0 +1,7 @@
+﻿Model,Electricity-96 MSE,Electricity-96 MAE,Traffic-96 MSE,Traffic-96 MAE
+MSPatch,0.151,0.242,0.445,0.278
+BandRefNet,0.145,0.241,0.410,0.270
+w/o-Freq,0.145,0.241,0.413,0.273
+w/o-SepList,0.146,0.242,0.411,0.272
+w/o-CV,0.152,0.243,0.443,0.278
+Freq-Only,0.168,0.255,0.448,0.293
